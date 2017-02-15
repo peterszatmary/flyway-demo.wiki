@@ -61,3 +61,24 @@ datasource.mysql.password.preprod=root
 # dev / test / preprod, change for different environment database
 environment=dev
 ```
+
+## Run with 
+```
+environment=dev
+```
+
+![dev app](https://github.com/peterszatmary/just-like-that/blob/master/imgs/flyway-demo/dev-app.png)
+
+## Run with 
+```
+environment=test
+```
+
+![test app](https://github.com/peterszatmary/just-like-that/blob/master/imgs/flyway-demo/test-app.png)
+
+## Run with 
+```
+environment=preprod
+```
+
+![preprod app](https://github.com/peterszatmary/just-like-that/blob/master/imgs/flyway-demo/preprod-app.png)
